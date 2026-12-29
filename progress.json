@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:38:39.675Z",
+  "generated_at": "2026-12-29T22:24:26.132Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -231,6 +231,19 @@
       "path": "math/0015-matrix-decompositions-lu-and-qr",
       "first_solved_at": "2026-12-29T21:38:39.340Z",
       "last_pushed_at": "2026-12-29T21:38:39.340Z"
+    },
+    "intuition:how-wrong": {
+      "kind": "intuition",
+      "id": "how-wrong",
+      "title": "How wrong is the forecast?",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/how-wrong",
+      "path": "intuition/how-wrong-how-wrong-is-the-forecast",
+      "first_solved_at": "2026-12-29T22:24:25.251Z",
+      "last_pushed_at": "2026-12-29T22:24:25.251Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
